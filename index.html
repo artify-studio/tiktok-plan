@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Services - Buy Likes, Views & Followers</title>
+    <style>
+        :root {
+            --primary: #25F4EE;
+            --secondary: #FE2C55;
+            --dark: #010101;
+            --light: #FFFFFF;
+            --gray: #F1F1F2;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--gray);
+            color: var(--dark);
+        }
+        
+        header {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: var(--light);
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background-color: var(--light);
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .service-card {
+            background-color: var(--light);
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .service-card h3 {
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 0.5rem;
+        }
+        
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 1rem 0;
+            color: var(--dark);
+        }
+        
+        .price span {
+            color: var(--secondary);
+        }
+        
+        .service-card ul {
+            list-style-type: none;
+            margin: 1rem 0;
+        }
+        
+        .service-card li {
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed var(--gray);
+        }
+        
+        .service-card li:last-child {
+            border-bottom: none;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: var(--light);
+            padding: 12px 24px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-top: 1rem;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(254, 44, 85, 0.3);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(254, 44, 85, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            background-color: var(--dark);
+            color: var(--light);
+            margin-top: 2rem;
+        }
+        
+        .disclaimer {
+            background-color: #FFEEF0;
+            border-left: 4px solid var(--secondary);
+            padding: 1rem;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .services {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">TikTok Services</div>
+        <p>Buy High Quality TikTok Likes, Views & Followers</p>
+    </header>
+    
+    <div class="container">
+        <div class="intro">
+            <h2>Boost Your TikTok Presence</h2>
+            <p>Get more engagement on your TikTok profile with our high-quality services. Fast delivery and affordable prices.</p>
+        </div>
+        
+        <div class="disclaimer">
+            <strong>Disclaimer:</strong> These services are for entertainment purposes only. We do not guarantee any specific results from using our services.
+        </div>
+        
+        <div class="services">
+            <!-- Likes Service -->
+            <div class="service-card">
+                <h3>TikTok Likes</h3>
+                <div class="price">1,000 Likes = <span>20 TK</span></div>
+                <ul>
+                    <li>✓ High Quality Likes</li>
+                    <li>✓ Instant Delivery</li>
+                    <li>✓ 24/7 Support</li>
+                    <li>✓ No Password Required</li>
+                </ul>
+                <button class="btn order-btn" data-service="TikTok Likes" data-price="20" data-unit="1000">Order Now</button>
+            </div>
+            
+            <!-- Views Service -->
+            <div class="service-card">
+                <h3>TikTok Views</h3>
+                <div class="price">1,000 Views = <span>2 TK</span></div>
+                <ul>
+                    <li>✓ High Retention Views</li>
+                    <li>✓ Fast Delivery</li>
+                    <li>✓ Real Engagement</li>
+                    <li>✓ Safe for Your Account</li>
+                </ul>
+                <button class="btn order-btn" data-service="TikTok Views" data-price="2" data-unit="1000">Order Now</button>
+            </div>
+            
+            <!-- Followers Service -->
+            <div class="service-card">
+                <h3>TikTok Followers</h3>
+                <div class="price">1,000 Followers = <span>300 TK</span></div>
+                <ul>
+                    <li>✓ Real Looking Profiles</li>
+                    <li>✓ Gradual Delivery</li>
+                    <li>✓ No Password Needed</li>
+                    <li>✗ No Guarantee</li>
+                </ul>
+                <button class="btn order-btn" data-service="TikTok Followers" data-price="300" data-unit="1000">Order Now</button>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 TikTok Services. All rights reserved.</p>
+        <p>Contact us on WhatsApp: <a href="https://wa.me/8801970262017" style="color: #25D366;">+8801970262017</a></p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const orderBtns = document.querySelectorAll('.order-btn');
+            const whatsappNumber = "8801970262017";
+            
+            orderBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const service = this.getAttribute('data-service');
+                    const price = this.getAttribute('data-price');
+                    const unit = this.getAttribute('data-unit');
+                    
+                    const message = `Hello! I want to order ${service} service.\n\n` +
+                                   `• Service: ${service}\n` +
+                                   `• Price: ${price} TK per ${unit}\n\n` +
+                                   `Please provide payment details.`;
+                    
+                    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
